@@ -1,11 +1,45 @@
 {
-  "test_acc": 0.3311897106109325,
-  "cv_bal_acc": 0.32113213255912065,
-  "best_params": {"pca__n_components": 0.98, "svc__C": 2},
-  "svm_gamma": "scale",
-  "classes": ["Feeling", "Friend", "Happy", "Married", "Necessities", "NewYork", "RememberMe", "TryEverything"],
+  "features": "pitch contour (113) + key-invariant chroma (101)",
+  "test_seg_acc": 0.47266881028938906,
+  "test_seg_bal_acc": 0.46611848354632696,
+  "test_rec_acc": 0.5403225806451613,
+  "test_rec_bal_acc": 0.5365575633087243,
+  "test_seg_acc_by_style": {
+    "hum": 0.4876543209876543,
+    "whistle": 0.4563758389261745
+  },
+  "test_rec_recall_by_class": {
+    "Feeling": 0.29411764705882354,
+    "Friend": 0.5,
+    "Happy": 0.7368421052631579,
+    "Married": 0.5833333333333334,
+    "Necessities": 0.7647058823529411,
+    "NewYork": 0.4375,
+    "RememberMe": 0.5384615384615384,
+    "TryEverything": 0.4375
+  },
+  "cv_bal_acc": 0.4856007566895251,
+  "best_params": {
+    "pca__n_components": 0.98,
+    "svc__C": 3
+  },
+  "classes": [
+    "Feeling",
+    "Friend",
+    "Happy",
+    "Married",
+    "Necessities",
+    "NewYork",
+    "RememberMe",
+    "TryEverything"
+  ],
   "speakers": 187,
-  "segments": {"train": 1585, "val": 350, "test": 311},
-  "n_features": 751,
+  "segments": {
+    "train": 1585,
+    "val": 350,
+    "test": 311
+  },
+  "test_recordings": 124,
+  "n_features": 214,
   "cv_n_splits": 3
 }

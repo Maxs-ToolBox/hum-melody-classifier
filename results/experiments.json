@@ -1,0 +1,127 @@
+{
+  "baseline (MFCC+spectral+chroma)": {
+    "dims": 751,
+    "cv_bal_acc": 0.31064290305267755,
+    "test_seg_acc": 0.3279742765273312,
+    "test_seg_bal_acc": 0.3291339279992525,
+    "test_rec_soft_vote": 0.3225806451612903,
+    "test_rec_hard_vote": 0.3225806451612903,
+    "seg_acc_hum": 0.345679012345679,
+    "seg_acc_whistle": 0.3087248322147651,
+    "best_params": {
+      "pca__n_components": 0.99,
+      "svc__C": 2.0
+    }
+  },
+  "MFCC only": {
+    "dims": 702,
+    "cv_bal_acc": 0.29400839636926673,
+    "test_seg_acc": 0.2958199356913183,
+    "test_seg_bal_acc": 0.2974686407363163,
+    "test_rec_soft_vote": 0.3064516129032258,
+    "test_rec_hard_vote": 0.3064516129032258,
+    "seg_acc_hum": 0.3148148148148148,
+    "seg_acc_whistle": 0.2751677852348993,
+    "best_params": {
+      "pca__n_components": 0.99,
+      "svc__C": 4.0
+    }
+  },
+  "no MFCC (spectral+chroma)": {
+    "dims": 49,
+    "cv_bal_acc": 0.24012013507053429,
+    "test_seg_acc": 0.2379421221864952,
+    "test_seg_bal_acc": 0.23121339313389028,
+    "test_rec_soft_vote": 0.22580645161290322,
+    "test_rec_hard_vote": 0.22580645161290322,
+    "seg_acc_hum": 0.2962962962962963,
+    "seg_acc_whistle": 0.174496644295302,
+    "best_params": {
+      "pca__n_components": 0.98,
+      "svc__C": 3.0
+    }
+  },
+  "key-invariant chroma": {
+    "dims": 101,
+    "cv_bal_acc": 0.4140987538241672,
+    "test_seg_acc": 0.3954983922829582,
+    "test_seg_bal_acc": 0.38372348685590363,
+    "test_rec_soft_vote": 0.46774193548387094,
+    "test_rec_hard_vote": 0.4596774193548387,
+    "seg_acc_hum": 0.35185185185185186,
+    "seg_acc_whistle": 0.4429530201342282,
+    "best_params": {
+      "pca__n_components": 0.99,
+      "svc__C": 1.0
+    }
+  },
+  "pitch contour": {
+    "dims": 113,
+    "cv_bal_acc": 0.435368425557521,
+    "test_seg_acc": 0.3633440514469453,
+    "test_seg_bal_acc": 0.3607816252883012,
+    "test_rec_soft_vote": 0.45161290322580644,
+    "test_rec_hard_vote": 0.4435483870967742,
+    "seg_acc_hum": 0.4012345679012346,
+    "seg_acc_whistle": 0.3221476510067114,
+    "best_params": {
+      "pca__n_components": 0.98,
+      "svc__C": 2.0
+    }
+  },
+  "contour + inv. chroma": {
+    "dims": 214,
+    "cv_bal_acc": 0.4856007566895251,
+    "test_seg_acc": 0.47266881028938906,
+    "test_seg_bal_acc": 0.46611848354632696,
+    "test_rec_soft_vote": 0.5403225806451613,
+    "test_rec_hard_vote": 0.5161290322580645,
+    "seg_acc_hum": 0.4876543209876543,
+    "seg_acc_whistle": 0.4563758389261745,
+    "best_params": {
+      "pca__n_components": 0.98,
+      "svc__C": 3.0
+    }
+  },
+  "contour + inv. chroma + spectral": {
+    "dims": 239,
+    "cv_bal_acc": 0.47525862387301476,
+    "test_seg_acc": 0.4533762057877814,
+    "test_seg_bal_acc": 0.44678919429790204,
+    "test_rec_soft_vote": 0.49193548387096775,
+    "test_rec_hard_vote": 0.4838709677419355,
+    "seg_acc_hum": 0.47530864197530864,
+    "seg_acc_whistle": 0.42953020134228187,
+    "best_params": {
+      "pca__n_components": 0.99,
+      "svc__C": 4.0
+    }
+  },
+  "baseline + contour + inv. chroma": {
+    "dims": 965,
+    "cv_bal_acc": 0.44563535969655726,
+    "test_seg_acc": 0.43086816720257237,
+    "test_seg_bal_acc": 0.4287860414964226,
+    "test_rec_soft_vote": 0.4596774193548387,
+    "test_rec_hard_vote": 0.45161290322580644,
+    "seg_acc_hum": 0.4506172839506173,
+    "seg_acc_whistle": 0.40939597315436244,
+    "best_params": {
+      "pca__n_components": 0.98,
+      "svc__C": 2.0
+    }
+  },
+  "DTW k-NN on contours (recording level)": {
+    "val_acc_by_k": {
+      "1": 0.4796747967479675,
+      "3": 0.4959349593495935,
+      "5": 0.5365853658536586,
+      "7": 0.5691056910569106,
+      "9": 0.5691056910569106,
+      "15": 0.5772357723577236
+    },
+    "best_k": 15,
+    "test_rec_acc": 0.41935483870967744,
+    "n_test_recordings": 124
+  }
+}

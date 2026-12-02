@@ -21,6 +21,13 @@ HOP_RATIO = 0.5     # 50% overlap between segments
 N_MFCC = 26
 N_MELS = 96
 
+# Melody features (pitch contour + key-invariant chroma), computed once per recording and cached
+MELODY_SR = 16000          # resample to 16 kHz for pYIN and chroma
+MELODY_HOP = 320           # 20 ms frames (50 fps)
+PITCH_FMIN = 65.0          # Hz: low hums ...
+PITCH_FMAX = 4000.0        # ... up to high whistles
+CACHE_FRAMES = DATA_ROOT / "cache_frames_v1.joblib"
+
 # Model and tuning
 RANDOM_STATE = 42
 PCA_GRID = [0.98, 0.99]   # fraction of variance kept
@@ -30,6 +37,7 @@ CV_SPLITS = 3
 
 # Outputs
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "outputs"))
-MODEL_PATH = OUTPUT_DIR / "fused_svm.joblib"
+MODEL_PATH = OUTPUT_DIR / "melody_svm.joblib"
 LABELS_PATH = OUTPUT_DIR / "label_encoder.joblib"
 METRICS_PATH = OUTPUT_DIR / "metrics.json"
+EXPERIMENTS_PATH = OUTPUT_DIR / "experiments.json"
