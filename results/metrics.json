@@ -1,0 +1,11 @@
+{
+  "test_acc": 0.3311897106109325,
+  "cv_bal_acc": 0.32113213255912065,
+  "best_params": {"pca__n_components": 0.98, "svc__C": 2},
+  "svm_gamma": "scale",
+  "classes": ["Feeling", "Friend", "Happy", "Married", "Necessities", "NewYork", "RememberMe", "TryEverything"],
+  "speakers": 187,
+  "segments": {"train": 1585, "val": 350, "test": 311},
+  "n_features": 751,
+  "cv_n_splits": 3
+}
